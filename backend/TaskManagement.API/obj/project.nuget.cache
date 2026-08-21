@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "dgSpecHash": "L/PuiSs1arU=",
+  "success": false,
+  "projectFilePath": "F:\\Task Management Tool\\backend\\TaskManagement.API\\TaskManagement.API.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "Failed to download package 'Serilog.AspNetCore.8.0.3' from 'https://www.nuget.org/api/v2/package/Serilog.AspNetCore/8.0.3'.\r\nA connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (globalcdn.nuget.org:443)\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "Failed to download package 'Serilog.Sinks.Console.6.0.0' from 'https://www.nuget.org/api/v2/package/Serilog.Sinks.Console/6.0.0'.\r\nA connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (globalcdn.nuget.org:443)\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "Failed to download package 'Serilog.Sinks.File.6.0.0' from 'https://www.nuget.org/api/v2/package/Serilog.Sinks.File/6.0.0'.\r\nA connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (globalcdn.nuget.org:443)\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "Failed to download package 'Swashbuckle.AspNetCore.6.7.3' from 'https://www.nuget.org/api/v2/package/Swashbuckle.AspNetCore/6.7.3'.\r\nA connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (globalcdn.nuget.org:443)\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "The feed 'NuGetV2 [https://www.nuget.org/api/v2/]' lists package 'Serilog.Sinks.Console.6.0.0' but multiple attempts to download the nupkg have failed. The feed is either invalid or required packages were removed while the current operation was in progress. Verify the package exists on the feed and try again."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "The feed 'NuGetV2 [https://www.nuget.org/api/v2/]' lists package 'Serilog.Sinks.File.6.0.0' but multiple attempts to download the nupkg have failed. The feed is either invalid or required packages were removed while the current operation was in progress. Verify the package exists on the feed and try again."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "Failed to download package 'Microsoft.AspNetCore.Authentication.JwtBearer.8.0.8' from 'https://www.nuget.org/api/v2/package/Microsoft.AspNetCore.Authentication.JwtBearer/8.0.8'.\r\nA connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (globalcdn.nuget.org:443)\r\n  A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "The feed 'NuGetV2 [https://www.nuget.org/api/v2/]' lists package 'Serilog.AspNetCore.8.0.3' but multiple attempts to download the nupkg have failed. The feed is either invalid or required packages were removed while the current operation was in progress. Verify the package exists on the feed and try again."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "The feed 'NuGetV2 [https://www.nuget.org/api/v2/]' lists package 'Swashbuckle.AspNetCore.6.7.3' but multiple attempts to download the nupkg have failed. The feed is either invalid or required packages were removed while the current operation was in progress. Verify the package exists on the feed and try again."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "The feed 'NuGetV2 [https://www.nuget.org/api/v2/]' lists package 'Microsoft.EntityFrameworkCore.Design.8.0.8' but multiple attempts to download the nupkg have failed. The feed is either invalid or required packages were removed while the current operation was in progress. Verify the package exists on the feed and try again."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "The feed 'NuGetV2 [https://www.nuget.org/api/v2/]' lists package 'Microsoft.AspNetCore.Authentication.JwtBearer.8.0.8' but multiple attempts to download the nupkg have failed. The feed is either invalid or required packages were removed while the current operation was in progress. Verify the package exists on the feed and try again."
+    }
+  ]
+}
